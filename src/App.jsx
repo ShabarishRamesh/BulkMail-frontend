@@ -12,7 +12,7 @@ function App() {
   const sendEmailPromise = (message, emailList, subject) => {
     return new Promise((resolve, reject) => {
       axios
-        .post("http://localhost:3500/send-email", { message, emailList, subject })
+        .post("https://bulkmail-backend-pdot.onrender.com/send-email", { message, emailList, subject })
         .then((res) => {
           if (res.data === true) {
             resolve("Emails sent successfully ✅");
